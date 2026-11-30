@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/sudoku",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Sudoku Generator creates 9x9 Sudoku puzzle grids across multiple difficulty settings, returned as an 81-character row-major string with \"-\" for empty cells, plus a ready-to-render HTML table and an image. Paid plans add the full solution grid for validation or hints.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
