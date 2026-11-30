@@ -1,0 +1,16 @@
+name: apiverve_sudoku
+description: "Sudoku Generator creates 9x9 Sudoku puzzle grids across multiple difficulty settings, returned as an 81-character row-major string with \"-\" for empty cells, plus a ready-to-render HTML table and an image. Paid plans add the full solution grid for validation or hints."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/sudoku?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/sudoku-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
